@@ -147,14 +147,14 @@ Implied volatilities were computed from the mid price of out-of-the-money SPY op
 
 | Quantity | Value |
 |---|---|
-| Spot | 723.41 (close of 2026-12-28) |
-| Expiry | 2027-02-19 (T = 0.140 years) |
+| Spot | 723.41 (close of 2026-12-31) |
+| Expiry | 2027-02-19 (T = 0.134 years) |
 | Options used | 54, covering K/S from 0.80 to 1.17 |
 | Risk-free rate | 4% (a round number, see limitations) |
-| Implied volatility at 95% / 100% / 105% moneyness | 18.3% / 13.2% / 10.4% |
-| Skew (95% minus at-the-money) | 5.1 points |
+| Implied volatility at 95% / 100% / 105% moneyness | 19.6% / 15.2% / 11.6% |
+| Skew (95% minus at-the-money) | 4.4 points |
 | Historical volatility used by the model | 17.7%, flat across strikes |
-| Mean difference from Yahoo's own implied volatility | 1.4 points |
+| Mean difference from Yahoo's own implied volatility | 1.0 points |
 
 <p align="center">
   <img src="figures/implied_vol_smile.png" width="70%" alt="SPY implied volatility against moneyness with the model's flat historical volatility">
