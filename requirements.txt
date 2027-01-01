@@ -1,0 +1,14 @@
+# Core numerics and plotting
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+
+# Time-series diagnostics (autocorrelation plots)
+statsmodels>=0.14
+
+# Market data (SPY prices and option chain)
+yfinance>=0.2.50
+
+# To run the notebook locally (not needed in Google Colab)
+notebook
