@@ -147,9 +147,9 @@ Implied volatilities were computed from the mid price of out-of-the-money SPY op
 
 | Quantity | Value |
 |---|---|
-| Spot | 738.58 (close of 2026-12-28) |
+| Spot | 723.41 (close of 2026-12-28) |
 | Expiry | 2027-02-19 (T = 0.140 years) |
-| Options used | 58, covering K/S from 0.81 to 1.19 |
+| Options used | 54, covering K/S from 0.80 to 1.17 |
 | Risk-free rate | 4% (a round number, see limitations) |
 | Implied volatility at 95% / 100% / 105% moneyness | 18.3% / 13.2% / 10.4% |
 | Skew (95% minus at-the-money) | 5.1 points |
